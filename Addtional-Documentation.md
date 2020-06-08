@@ -2,7 +2,7 @@ Two additional options
 
 --action upgrade
 
-Updates GYB 1.36 databases to utilize the S3 and compression functionality
+Updates GYB 1.36 databases to utilize the compression functionality
 
 --aws-s3 S3_BUCKET
 
